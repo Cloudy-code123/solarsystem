@@ -1,1 +1,1 @@
-This is solar system simulation and using python
+This is solar system simulation and using python.
